@@ -1,7 +1,7 @@
-# MS18+
+# MirzaStream-NSFW
 
-Repo ekstensi CloudStream MS18+.
+Repo ekstensi CloudStream MirzaStream-NSFW.
 
 Tambahkan repo ini di CloudStream:
 
-`https://raw.githubusercontent.com/Bagasrabiaxmirs123/MS18-plus/main/repo.json`
+`https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/repo.json`

@@ -1,8 +1,8 @@
 {
-  "name": "MS18+",
-  "description": "Ekstensi CloudStream MS18+",
+  "name": "MirzaStream-NSFW",
+  "description": "Ekstensi CloudStream MirzaStream-NSFW",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MS18-plus/main/plugins.json"
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/plugins.json"
   ]
 }
