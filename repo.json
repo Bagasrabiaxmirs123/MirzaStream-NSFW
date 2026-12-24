@@ -1,0 +1,8 @@
+{
+  "name": "MS18+",
+  "description": "Ekstensi CloudStream MS18+",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MS18-plus/main/plugins.json"
+  ]
+}

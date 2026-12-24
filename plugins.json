@@ -1,0 +1,17 @@
+[
+  {
+    "name": "IndoAV",
+    "internalName": "IndoAV",
+    "description": "IndoAV (indoav.com) \u2014 video Indonesia, kategori, pencarian, trending",
+    "authors": [
+      "Xiaodi"
+    ],
+    "version": 13,
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MS18-plus/main/IndoAV12.cs3",
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ]
+  }
+]
