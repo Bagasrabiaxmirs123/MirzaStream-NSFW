@@ -2,7 +2,7 @@
   {
     "name": "IndoAV",
     "internalName": "IndoAV",
-    "description": "IndoAV (indoav.com) \u2014 video Indonesia, kategori, pencarian, trending",
+    "description": "IndoAV (indoav.com) — video Indonesia, kategori, pencarian, trending",
     "authors": [
       "Xiaodi"
     ],
@@ -13,5 +13,82 @@
     "tvTypes": [
       "NSFW"
     ]
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hanime.tv&sz=%size%",
+    "fileHash": "sha256-080d92dd124103a551d7259b6f3d5bf02821ca4084c9e23c2ff3e8f4d8503abb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 26902,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Hanime",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/Hanime.cs3",
+    "name": "Hanime"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/Minioppai.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "Minioppai",
+    "internalName": "Minioppai",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai.",
+    "fileSize": 35745,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minioppai.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a374004e80229a95236597914ce4ba0a194866ebdc31f3df40b7eaf4533951c0"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://nekopoi.care&sz=%size%",
+    "fileHash": "sha256-96a116a0eeb1cf89f19e013c4b482e65b23c816ae287d6a7d374ae243ae3471e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 27720,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "Nekopoi",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/Nekopoi.cs3",
+    "name": "Nekopoi"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=http://167.71.237.49&sz=%size%",
+    "fileHash": "sha256-35de2780258d4f502f20f3ab15852964f63bb35a3b1dcb5d553f8505acfbc188",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 15783,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "SemiRebahin",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-NSFW/main/SemiRebahin.cs3",
+    "name": "SemiRebahin"
   }
 ]
